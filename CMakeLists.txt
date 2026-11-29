@@ -105,7 +105,7 @@ if(COMPILER_TMP)
 endif()
 
 if(MSVC)
-    target_compile_options(picOverlay PRIVATE /utf-8 /EHsc)
+    target_compile_options(picOverlay PRIVATE /utf-8 /EHsc /permissive-)
     set_target_properties(picOverlay PROPERTIES
         MSVC_RUNTIME_LIBRARY "MultiThreadedDLL"
     )

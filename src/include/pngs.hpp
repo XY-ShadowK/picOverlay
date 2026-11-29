@@ -5,6 +5,8 @@ time: 2026/10/14 22:27:22
 #ifndef _PNGS_HPP_
 #define _PNGS_HPP_
 
+#include "include/config.h"
+
 #include <string>
 
 #include "include/pictures.hpp"

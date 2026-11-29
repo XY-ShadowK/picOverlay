@@ -5,6 +5,8 @@ time: 2026/10/14 22:26:42
 #ifndef _BUFFER_HPP_
 #define _BUFFER_HPP_
 
+#include "include/config.h"
+
 #include <cstdint>
 #include "zlib.h"
 

@@ -5,6 +5,8 @@ time: 2026/10/14 22:27:11
 #ifndef _PICTURES_HPP_
 #define _PICTURES_HPP_
 
+#include "include/config.h"
+
 #include <memory>
 #include <type_traits>
 #include <cinttypes>

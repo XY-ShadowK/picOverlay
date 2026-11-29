@@ -1,7 +1,10 @@
+#include "include/config.h"
+
 #include <iostream>
 #include <cstdlib>
 
 #include "Error_Utils.hpp"
+#include "File_Path.hpp"
 #include "File_Utils.hpp"
 
 #include "include/pngs.hpp"

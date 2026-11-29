@@ -5,6 +5,8 @@ time: 2026/10/14 22:26:51
 #ifndef _BYTES_HPP_
 #define _BYTES_HPP_
 
+#include "include/config.h"
+
 #include <type_traits>
 #include <string.h>
 #include <cinttypes>
