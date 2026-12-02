@@ -6,19 +6,20 @@
 
 #include "include/config.h"
 
+#include <cinttypes>
+#include <type_traits>
 #include <iostream>
 #include <cstdio>
 #include <string>
 #include <unordered_map>
 #include <map>
-#include <bitset>
 #include <fstream>
+#include <filesystem>
 #include <sstream>
 #include <iomanip>
-#include <type_traits>
-#include <cinttypes>
 
 #include "Universe_Entry.hpp"
+#include "File_Path.hpp"
 #include "cxxopts.hpp"
 
 #include "include/pictures.hpp"
@@ -213,6 +214,8 @@ int resolve() {
         return -1;
     }
     printf("\n");
+
+    std::filesystem::create_directories(WindowsRub::File::getFilePathU8(outPath));
 
     string line, command, tempStr;
     stringstream ss;
